@@ -1,0 +1,22 @@
+{
+  "name": "coze-chat-sdk-integration",
+  "version": "1.0.0",
+  "description": "为单页HTML网页添加Coze Chat SDK模块并实现会话隔离功能",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev . --compatibility-date=2024-01-01",
+    "deploy": "wrangler pages deploy ."
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "keywords": [
+    "coze",
+    "chat-sdk",
+    "session-isolation",
+    "cloudflare-pages",
+    "jwt-auth"
+  ],
+  "author": "项目开发者",
+  "license": "MIT"
+}
